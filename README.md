@@ -68,3 +68,7 @@ pyside6-uic designer/about_me_dialog.ui -o src/ui_about_me_dialog.py
 ## Licença
 
 Este projeto está licenciado sob a licença [MIT](LICENSE).
+
+## Autor
+
+**Eliandro Sérgio** — [GitHub](https://github.com/eliandrosergio/akcit-minicurso-introducao-ao-python) | [Portfólio](https://eliandro.ngolabyte.ao) | [eliandrosergio42@gmail.com](mailto:eliandrosergio42@gmail.com)
